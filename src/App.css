@@ -31,3 +31,15 @@
   width: fit-content;
   height: fit-content;
 }
+
+.light-theme button {
+  background-color: var(--light-theme-background);
+  color: var(--light-theme-text);
+  border: 1.5px solid var(--light-theme-text);
+}
+
+.dark-theme button {
+  background-color: var(--dark-theme-background);
+  color: var(--dark-theme-text);
+  border: 1px solid var(--dark-theme-text);
+}
